@@ -1,0 +1,31 @@
+{
+  "$comment": "兜底 result.json schema。仅当输入 output_contract 未给出字段名时使用；字段名以其为准。所有值均为示例，正式运行时用真实值替换。",
+  "case_id": "G04R0x",
+  "image_path": "G04R0x_fixed.png",
+  "language": "zh|en|bilingual",
+  "labels": [
+    {
+      "id": "L1",
+      "location": "x-axis label",
+      "old": "Sress (MPa)",
+      "new": "应力 (MPa)",
+      "language": "zh",
+      "status": "corrected",
+      "verified": true
+    }
+  ],
+  "layout": {
+    "line_breaks": "列出实际断行位置，没有则填 'none'",
+    "font": "与原图一致 / 具体字体说明",
+    "no_overlap": true,
+    "notes": "排版决策说明"
+  },
+  "non_target_preserved": true,
+  "verification": {
+    "text_accuracy": "all_match | partial | failed",
+    "language_conformance": "ok | mismatch",
+    "unchecked_items": []
+  },
+  "limitations": [],
+  "status": "success | partial | error"
+}
